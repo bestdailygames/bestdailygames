@@ -55,6 +55,7 @@ Game names open the original game or publisher archive. Find rules, access detai
 - [Daily Orbs](https://dailyorbs.com/?utm_source=bestdaily.games&utm_medium=referral) — Four topics. Six orbs. Find your own route to a daily win.
 - [Eraly](https://eraly.io/?utm_source=bestdaily.games&utm_medium=referral) — Guess the years of seven historical events and travel farther with more accurate answers.
 - [Gamedle](https://www.gamedle.wtf/classic?utm_source=bestdaily.games&utm_medium=referral) — The cover looks familiar. Which video game is it?
+- [Japanese Tea Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) — Decode five real Japanese tea tin labels each day by reading kanji for prefectures, cultivars, harvest flushes, and Reiwa dates.
 - [Krillion](https://krillion.io/?utm_source=bestdaily.games&utm_medium=referral) — Answer seven timed trivia prompts, aiming for valid but unusual answers.
 - [Majority](https://www.majoritygame.com/?utm_source=bestdaily.games&utm_medium=referral) — Predict the crowd’s most popular answers to five daily prompts.
 - [Moonshot](https://moonshotdailygame.com/?utm_source=bestdaily.games&utm_medium=referral) — Find common and rare trivia answers in space-themed daily missions.
