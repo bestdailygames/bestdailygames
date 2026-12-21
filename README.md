@@ -90,6 +90,7 @@ Game names open the original game or publisher archive. Find rules, access detai
 
 - [Murdle](https://murdle.com/?utm_source=bestdaily.games&utm_medium=referral) — Use clues and a deduction grid to solve the daily murder mystery.
 - [NYT Pips](https://www.nytimes.com/games/pips?utm_source=bestdaily.games&utm_medium=referral) — Place dominoes on a board so the dots satisfy every colored region’s rule.
+- [Play Headcount](https://playheadcount.com/?utm_source=bestdaily.games&utm_medium=referral) — Estimate the exact crowd count across five animated rooms each day, plus an unlimited practice mode.
 - [Pyralinks](https://www.pyralinks.com/?utm_source=bestdaily.games&utm_medium=referral) — Swap the pyramid. Find the links that hold it together.
 
 ### Daily music games
