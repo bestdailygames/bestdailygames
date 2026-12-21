@@ -65,6 +65,7 @@ Game names open the original game or publisher archive. Find rules, access detai
 
 - [Farflung](https://farflung.game/?utm_source=bestdaily.games&utm_medium=referral) — Drop five country pins and travel further with less obvious correct answers.
 - [Draw the Border](https://drawtheborder.com/?utm_source=bestdaily.games&utm_medium=referral) — The map is missing a country. Draw it back from memory.
+- [FoodGuessr Unlimited](https://foodguessrunlimited.com/?utm_source=bestdaily.games&utm_medium=referral) — Identify five world dishes on the map in unlimited or daily seeded rounds with nearest-border distance scoring.
 - [Globle](https://globle-game.com/game?utm_source=bestdaily.games&utm_medium=referral) — Find the mystery country using warmer and colder colors on a globe.
 - [MapTap](https://maptap.gg/?utm_source=bestdaily.games&utm_medium=referral) — Locate cities on a rotatable globe and see how close your guesses land.
 - [Travle](https://travle.earth/?utm_source=bestdaily.games&utm_medium=referral) — Connect two countries. Make every border crossing count.
