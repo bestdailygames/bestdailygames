@@ -38,6 +38,7 @@ Game names open the original game or publisher archive. Find rules, access detai
 ### Daily word games
 
 - [Chainle](https://chainle.io/?utm_source=bestdaily.games&utm_medium=referral) — One word to connect the clues. Five rounds to make it click.
+- [Chainlet](https://chainlet.online) — Answer five daily category prompts in a chain, where each answer starts with the last letter of the previous one and rarer answers score higher.
 - [Connections](https://www.nytimes.com/games/connections?utm_source=bestdaily.games&utm_medium=referral) — Sort sixteen words into four groups by their shared connections.
 - [Dartwords](https://www.dartwords.com/?utm_source=bestdaily.games&utm_medium=referral) — Use Darty’s meaning-based feedback to find the secret word.
 - [Feetle](https://feetle.fun/?utm_source=bestdaily.games&utm_medium=referral) — Change one letter per step to turn the daily starting word into FEET.
