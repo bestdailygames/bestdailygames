@@ -2,6 +2,10 @@
 
 Only substantive additions, corrections and editorial reviews belong here. Dates reflect completed work rather than an automatic daily refresh.
 
+## 2026-12-25
+
+- Added Daily Dice to Daily logic games, bringing the directory to 45 listings.
+
 ## 2026-11-12 — Original publisher links and four daily games
 
 - Added Extraplot, Huedle, Eraly and NYT Pips, bringing the directory to 43 listings.
