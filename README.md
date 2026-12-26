@@ -29,7 +29,7 @@ Players and creators are welcome. Keep descriptions factual and spoiler-free; di
 
 ## Current list of daily games
 
-**Last updated: 2026-11-12** · **44 listings** · [Changelog](CHANGELOG.md)
+**Last updated: 2026-12-25** · **45 listings** · [Changelog](CHANGELOG.md)
 
 Game names open the original game or publisher archive. Find rules, access details and play options in the [Best Daily Games guides](https://bestdaily.games/games/). Accounts, paid extras and reset times vary by publisher. Platforms and paused games have their own sections below.
 
@@ -88,6 +88,7 @@ Game names open the original game or publisher archive. Find rules, access detai
 
 ### Daily logic games
 
+- [Daily Dice](https://freegames.gg/daily) — Cross off numbers from 1 to 9 that add up to each dice roll, and try to cross off every one.
 - [Murdle](https://murdle.com/?utm_source=bestdaily.games&utm_medium=referral) — Use clues and a deduction grid to solve the daily murder mystery.
 - [NYT Pips](https://www.nytimes.com/games/pips?utm_source=bestdaily.games&utm_medium=referral) — Place dominoes on a board so the dots satisfy every colored region’s rule.
 - [Pyralinks](https://www.pyralinks.com/?utm_source=bestdaily.games&utm_medium=referral) — Swap the pyramid. Find the links that hold it together.
